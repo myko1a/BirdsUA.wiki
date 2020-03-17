@@ -1,5 +1,3 @@
-# Privacy Policy
-
 Mykola Levchenko built the _Птахи України_ app as a Free app. This SERVICE is provided by Mykola Levchenko at no cost and is intended for use as is.
 
 This page is used to inform visitors regarding my policies with the collection, use, and disclosure of Personal Information if anyone decided to use my SERVICE.
