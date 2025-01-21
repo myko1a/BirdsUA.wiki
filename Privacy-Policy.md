@@ -7,7 +7,7 @@ If you choose to use my SERVICE, then you agree to the collection and use of inf
 The terms used in this Privacy Policy have the same meanings as in our Terms and Conditions, which is accessible at _Птахи України_ unless otherwise defined in this Privacy Policy.
 
 ### Information Collection and Use
-This app does not collect user information, except favourite birds.
+This app does not collect user information, except favorite birds.
 
 ### Log Data
 I want to inform you that whenever you use my Service, in a case of an error in the app I collect data and information on your phone called Log Data. This Log Data may include information such as your device Internet Protocol (IP) address, device name, operating system version, the configuration of the app when utilizing my Service, the time and date of your use of the Service, and other statistics. 
